@@ -1,6 +1,17 @@
-# TRACKS
+# Tracks
 
-Tracks are not blocks, but rather items used to connect [Track Ties](https://github.com/JoonBug03/Sporkcart/wiki/Ties#track-ties) together.
+Default Tracks. They don't do anything special and are simply used to direct a Minecart in a direction. Fun!
 
-When you have two Track ties placed down facing in the right directions, you can click on one of the Ties with your Track of choice in hand, we'll call this the origin Ties Block. One you select that, go to the next Ties block and click it. This should create a track and that's it! 
-*Remember that the tracks will go *FROM* one Ties Block *TO* the other, so make sure to be very aware of the directions of your Ties.
+# Chain Drive Tracks
+
+Tracks that pull a cart. Designed for lift hills, but can be used in many different ways. Moves pretty fast.
+
+# Magnetic Tracks
+
+When powered with Redstone, these tracks accelerate any cart on it by a factor of how strong the signal is. When not powered, these tracks act as a soft brake, slowing minecarts down.
+
+# Station Tracks
+
+When powered with Redstone, these tracks slowly move a minecart along, directly correlated to how strong the signal is. When not powered, these tracks act as a hard brake, completely stopping minecarts.
+These tracks also ignore any gravity/physics, meaning they move at a constant speed.
+Designed for slower-moving dark rides and loading zones, but can be used in many different ways.
