@@ -8,7 +8,7 @@ If you want your carts to be silent, you can place wool underneath the cart. Any
 
 ### Concrete Functionality
 
-If you want to turn the cart to change the viewpoint, you can place concrete underneath the cart. Anywhere from 1-3 blocks below the Minecart will silence the cart.
+If you want to turn the cart to change the viewpoint, you can place concrete underneath the cart. Anywhere from 1-3 blocks below the Minecart will turn the cart.
 Different colored concrete has different turning amounts and directions.
 
 Clockwise:
